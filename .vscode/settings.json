@@ -1,0 +1,9 @@
+{
+    "C_Cpp.default.compilerPath": "/usr/bin/clang-20",
+    "files.associations": {
+        "iosfwd": "cpp",
+        "fstream": "cpp",
+        "format": "cpp",
+        "iostream": "cpp"
+    }
+}

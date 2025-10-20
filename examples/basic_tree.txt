@@ -1,0 +1,17 @@
+root
+	branch_1
+		a
+		b
+		c 
+	branch_2
+		1
+		2
+		3
+		
+	branch_3
+		another_branch
+			hello
+		my_name_is
+			slim
+				shady
+	another_branch
